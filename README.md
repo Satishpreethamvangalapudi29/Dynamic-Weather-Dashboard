@@ -10,7 +10,7 @@ The project focuses on delivering an interactive and visually appealing weather 
 
 **GitHub Repository:**
 
-https://github.com/Anjanisuryaprabha-K/Dynamic-Weather-Dashboard
+https://github.com/Satishpreethamvangalapudi29/Dynamic-Weather-Dashboard
 
 ---
 
